@@ -4,7 +4,7 @@ A self-hosted link-in-bio page for WordPress. You manage the links from the dash
 
 It is the page we use at [Torresburriel Estudio](https://torresburriel.com/) instead of a third-party link-in-bio service. We have released it under the GPL so anyone can use it, study it and improve it.
 
-![The public page on a phone](docs/public-en.png)
+![The public page on a laptop, a tablet and a phone](docs/devices.webp)
 
 ## Why
 

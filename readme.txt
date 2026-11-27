@@ -60,7 +60,7 @@ Yes, with the tbe_links_capability filter. By default, anyone who can edit pages
 
 == Screenshots ==
 
-1. The public page on a phone.
+1. The public page on a laptop, a tablet and a phone.
 2. The link editor in the dashboard.
 3. Settings with the colour preview and contrast check.
 
