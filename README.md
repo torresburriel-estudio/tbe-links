@@ -36,7 +36,7 @@ It is the page we use at [Torresburriel Estudio](https://torresburriel.com/) ins
 
 ## Installation
 
-1. Download `tbe-links-x.y.z.zip` from the [latest release](https://github.com/torresburriel-estudio/tbe-links/releases/latest).
+1. Download `tbe-links-1.0.0.zip` from [torresburriel.com/promo/plugin-enlaces/en/](https://torresburriel.com/promo/plugin-enlaces/en/). If you prefer to build it from this repository, run `git archive --format=zip --prefix=tbe-links/ -o tbe-links.zip main`: the folder inside the zip must be called `tbe-links`.
 2. In WordPress, go to **Plugins → Add New → Upload Plugin**, choose the zip and activate it.
 3. Open **Links** in the dashboard menu. Choose the folder name, logo and colours in **Settings**, add your links in **Content** and press **Save and publish**.
 4. Put the address of the page (for example `https://example.com/links/`) in your social profiles.
