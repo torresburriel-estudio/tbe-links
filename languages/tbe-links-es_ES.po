@@ -1,0 +1,574 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TBE Links 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/torresburriel-estudio/tbe-links/issues\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tbe-links\n"
+
+#, php-format
+msgid "%s deleted."
+msgstr "%s eliminado."
+
+#, php-format
+msgid "%s moved down."
+msgstr "%s ha bajado."
+
+#, php-format
+msgid "%s moved up."
+msgstr "%s ha subido."
+
+msgid "(external site)"
+msgstr "(sitio externo)"
+
+msgid "(featured)"
+msgstr "(destacado)"
+
+msgid "(hidden)"
+msgstr "(oculto)"
+
+msgid "(opens in a new tab)"
+msgstr "(se abre en una pestaña nueva)"
+
+msgid "Accent colour"
+msgstr "Color de acento"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "Add UTM parameters to links that point to my domains"
+msgstr "Añadir parámetros UTM a los enlaces que apuntan a mis dominios"
+
+msgid "Add block"
+msgstr "Añadir bloque"
+
+msgid "Add footer link"
+msgstr "Añadir enlace al pie"
+
+msgid "Add link to this block"
+msgstr "Añadir enlace a este bloque"
+
+msgid "Add network"
+msgstr "Añadir red"
+
+msgid "Added at the end."
+msgstr "Añadido al final."
+
+msgid "Address"
+msgstr "Dirección"
+
+msgid "Backups"
+msgstr "Copias de seguridad"
+
+msgid "Before importing"
+msgstr "Antes de importar"
+
+msgid "Before restoring"
+msgstr "Antes de restaurar"
+
+msgid "Before saving the links"
+msgstr "Antes de guardar los enlaces"
+
+msgid "Before saving the settings"
+msgstr "Antes de guardar los ajustes"
+
+msgid "Block"
+msgstr "Bloque"
+
+#, php-format
+msgid "Block %d without title"
+msgstr "Bloque %d sin título"
+
+msgid "Block title"
+msgstr "Título del bloque"
+
+#, php-format
+msgid "Check %1$s number %2$d: it needs a name and a valid address."
+msgstr "Revisa %1$s número %2$d: necesita un nombre y una dirección válida."
+
+msgid "Choose a JSON file of up to 1 MB."
+msgstr "Elige un archivo JSON de 1 MB como máximo."
+
+msgid "Choose logo"
+msgstr "Elegir logotipo"
+
+msgid "Colour preview"
+msgstr "Vista previa de los colores"
+
+msgid "Content"
+msgstr "Contenido"
+
+msgid "Correct it and save again. What you were editing is still in the form."
+msgstr ""
+"Corrígelo y vuelve a guardar. Lo que estabas editando sigue en el "
+"formulario."
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete block"
+msgstr "Eliminar bloque"
+
+msgid "Description"
+msgstr "Descripción"
+
+#, php-format
+msgid "Details of %s"
+msgstr "Datos de %s"
+
+msgid "Download backup"
+msgstr "Descargar copia"
+
+msgid ""
+"Download your links and settings as a JSON file, to keep a copy or move them"
+" to another site. The logo is not included."
+msgstr ""
+"Descarga tus enlaces y ajustes en un archivo JSON para guardar una copia o "
+"llevarlos a otra web. El logotipo no se incluye."
+
+msgid "Edit links"
+msgstr "Editar enlaces"
+
+msgid "Error: WordPress cannot write the page"
+msgstr "Error: WordPress no puede escribir la página"
+
+msgid "Error: the changes have not been published"
+msgstr "Error: los cambios no se han publicado"
+
+msgid "Error: the folder belongs to something else"
+msgstr "Error: la carpeta pertenece a otra cosa"
+
+msgid "Featured"
+msgstr "Destacado"
+
+msgid "Featured (accent button)"
+msgstr "Destacado (botón de color)"
+
+msgid "Featured link"
+msgstr "Enlace destacado"
+
+msgid "Folder"
+msgstr "Carpeta"
+
+msgid "Footer links"
+msgstr "Enlaces del pie"
+
+#, php-format
+msgid ""
+"Give WordPress write permission on %s. Until then, saving will not publish "
+"anything."
+msgstr ""
+"Da a WordPress permiso de escritura en %s. Hasta entonces, guardar no "
+"publicará nada."
+
+msgid "Header"
+msgstr "Cabecera"
+
+msgid "Header colour"
+msgstr "Color de la cabecera"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "History and backups"
+msgstr "Historial y copias"
+
+msgid "Import a backup"
+msgstr "Importar una copia"
+
+msgid "Import and publish"
+msgstr "Importar y publicar"
+
+msgid ""
+"It goes in the header, bottom right. Use a version that reads well on the "
+"header colour."
+msgstr ""
+"Va en la cabecera, abajo a la derecha. Usa una versión que se lea bien sobre"
+" el color de la cabecera."
+
+msgid ""
+"It replaces the current links and publishes them. The current version goes "
+"into the history first."
+msgstr ""
+"Sustituye los enlaces actuales y los publica. Antes, la versión actual pasa "
+"al historial."
+
+msgid "Leave it empty if you do not want a heading."
+msgstr "Déjalo vacío si no quieres encabezado."
+
+msgid "Let search engines index the page"
+msgstr "Permitir que los buscadores indexen la página"
+
+msgid "Line colour"
+msgstr "Color de las líneas"
+
+msgid "Link"
+msgstr "Enlace"
+
+#, php-format
+msgid "Link %d without title"
+msgstr "Enlace %d sin título"
+
+msgid "Links"
+msgstr "Enlaces"
+
+msgid ""
+"Links are grouped in blocks. A block without a title is shown without a "
+"heading, which suits a featured link at the top."
+msgstr ""
+"Los enlaces se agrupan en bloques. Un bloque sin título se muestra sin "
+"encabezado, útil para un enlace destacado arriba del todo."
+
+msgid ""
+"Links to these domains are not marked as external and, if UTM parameters are"
+" on, receive them. Separated by spaces, for example example.com "
+"www.example.com"
+msgstr ""
+"Los enlaces a estos dominios no se marcan como externos y, si las UTM están "
+"activadas, las reciben. Separados por espacios, por ejemplo ejemplo.com "
+"www.ejemplo.com"
+
+msgid "Loading the editor…"
+msgstr "Cargando el editor…"
+
+msgid "Logo"
+msgstr "Logotipo"
+
+msgid "Logo alternative text"
+msgstr "Texto alternativo del logotipo"
+
+msgid "Look"
+msgstr "Aspecto"
+
+#, php-format
+msgid "Made with %s"
+msgstr "Hecho con %s"
+
+msgid "Moment"
+msgstr "Momento"
+
+msgid "Move block down"
+msgstr "Bajar bloque"
+
+msgid "Move block up"
+msgstr "Subir bloque"
+
+msgid "Move down"
+msgstr "Bajar"
+
+msgid "Move up"
+msgstr "Subir"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "No address"
+msgstr "Sin dirección"
+
+msgid ""
+"No text colour reaches 4.5:1 on the accent colour. Choose a darker or "
+"lighter accent for the featured button."
+msgstr ""
+"Ningún color de texto llega a 4,5:1 sobre el color de acento. Elige un "
+"acento más oscuro o más claro para el botón destacado."
+
+msgid "Notice"
+msgstr "Aviso"
+
+msgid "Notice about contrast"
+msgstr "Aviso sobre el contraste"
+
+msgid "Optional. It helps other people find the plugin."
+msgstr "Opcional. Ayuda a que otras personas encuentren el plugin."
+
+msgid "Optional. One line under the title."
+msgstr "Opcional. Una línea bajo el título."
+
+msgid "Person"
+msgstr "Persona"
+
+msgid "Privacy"
+msgstr "Privacidad"
+
+msgid "Remove logo"
+msgstr "Quitar logotipo"
+
+#, php-format
+msgid "Reorder or delete %s"
+msgstr "Ordenar o eliminar %s"
+
+msgid "Restore this version"
+msgstr "Restaurar esta versión"
+
+msgid "Save and publish"
+msgstr "Guardar y publicar"
+
+msgid "Save settings and publish"
+msgstr "Guardar ajustes y publicar"
+
+msgid "Search engines and measurement"
+msgstr "Buscadores y medición"
+
+msgid "Sections"
+msgstr "Secciones"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Show “Made with TBE Links” in the footer"
+msgstr "Mostrar «Hecho con TBE Links» en el pie"
+
+msgid "Shown under the name in the accent colour."
+msgstr "Aparece bajo el nombre en el color de acento."
+
+msgid "Skip to the links"
+msgstr "Saltar a los enlaces"
+
+msgid ""
+"So your analytics tool shows which visits come from this page. The page "
+"itself sets no cookies and tracks nothing."
+msgstr ""
+"Así tu herramienta de analítica sabe qué visitas llegan desde esta página. "
+"La página en sí no pone cookies ni rastrea nada."
+
+msgid "Social networks"
+msgstr "Redes"
+
+msgid ""
+"Someone changed the links while you were editing. Reload the page to see the"
+" current version before saving."
+msgstr ""
+"Alguien ha cambiado los enlaces mientras editabas. Recarga la página para "
+"ver la versión actual antes de guardar."
+
+msgid "Starts with https://, mailto: or tel:."
+msgstr "Empieza por https://, mailto: o tel:."
+
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+msgid ""
+"Text colours are chosen automatically so that every text reaches at least "
+"WCAG AA contrast. If a colour does not contrast enough, we use a safer one "
+"for that text and tell you here."
+msgstr ""
+"Los colores del texto se eligen solos para que todo el texto llegue como "
+"mínimo al contraste AA de las WCAG. Si un color no contrasta lo suficiente, "
+"usamos otro más seguro para ese texto y te lo indicamos aquí."
+
+msgid "That file is not a TBE Links export."
+msgstr "Ese archivo no es una copia de TBE Links."
+
+msgid ""
+"The accent colour does not contrast enough with the header colour, so the "
+"subtitle is shown in the header text colour."
+msgstr ""
+"El color de acento no contrasta lo suficiente con el de la cabecera, así que"
+" el subtítulo se muestra en el color del texto de la cabecera."
+
+#, php-format
+msgid ""
+"The address of %1$s (“%2$s”) is not valid. It must start with https://, "
+"mailto: or tel:."
+msgstr ""
+"La dirección del %1$s («%2$s») no es válida. Tiene que empezar por https://,"
+" mailto: o tel:."
+
+msgid "The changes are saved but not published."
+msgstr "Los cambios se han guardado pero no se han publicado."
+
+msgid "The file has errors and we have not imported it:"
+msgstr "El archivo tiene errores y no lo hemos importado:"
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links, so we have "
+"not touched it. Choose another folder name in Settings."
+msgstr ""
+"La carpeta /%s/ ya existe y no la ha creado TBE Links, así que no la hemos "
+"tocado. Elige otro nombre de carpeta en Ajustes."
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links. Choose "
+"another folder name in Settings."
+msgstr ""
+"La carpeta /%s/ ya existe y no la ha creado TBE Links. Elige otro nombre de "
+"carpeta en Ajustes."
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links. Choose "
+"another name."
+msgstr ""
+"La carpeta /%s/ ya existe y no la ha creado TBE Links. Elige otro nombre."
+
+msgid ""
+"The folder name can only contain lowercase letters, numbers and hyphens, and"
+" cannot be a WordPress folder."
+msgstr ""
+"El nombre de la carpeta solo puede llevar minúsculas, números y guiones, y "
+"no puede ser una carpeta de WordPress."
+
+msgid ""
+"The header colour is too light for titles on the page background, so titles "
+"and buttons use dark grey."
+msgstr ""
+"El color de la cabecera es demasiado claro para los títulos sobre el fondo "
+"de la página, así que títulos y botones van en gris oscuro."
+
+msgid "The header name is missing."
+msgstr "Falta el nombre de la cabecera."
+
+msgid "The logo must be an image from the media library."
+msgstr "El logotipo tiene que ser una imagen de la biblioteca de medios."
+
+#, php-format
+msgid ""
+"The old folder /%s/ is still on the server. Delete it when you have updated "
+"your links in your social profiles."
+msgstr ""
+"La carpeta anterior /%s/ sigue en el servidor. Bórrala cuando hayas "
+"actualizado el enlace en tus perfiles de redes."
+
+#, php-format
+msgid ""
+"The page is published at %s followed by this name. Lowercase letters, "
+"numbers and hyphens."
+msgstr ""
+"La página se publica en %s seguido de este nombre. Minúsculas, números y "
+"guiones."
+
+msgid "The settings are saved but the page is not published."
+msgstr "Los ajustes se han guardado pero la página no se ha publicado."
+
+#, php-format
+msgid "The title of %s is missing."
+msgstr "Falta el título del %s."
+
+#, php-format
+msgid ""
+"There are no saved versions yet. Every time you save, we keep the previous "
+"version here. We keep the last %d."
+msgstr ""
+"Todavía no hay versiones guardadas. Cada vez que guardes, conservaremos aquí"
+" la versión anterior. Guardamos las %d últimas."
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+msgid ""
+"Usually the name of the organisation. If empty, the header name is used."
+msgstr ""
+"Normalmente, el nombre de la organización. Si lo dejas vacío, se usa el "
+"nombre de la cabecera."
+
+msgid "View the published page"
+msgstr "Ver la página publicada"
+
+msgid "Visible on the page"
+msgstr "Visible en la página"
+
+msgid "We cannot find that version in the history."
+msgstr "No encontramos esa versión en el historial."
+
+#, php-format
+msgid ""
+"We could not create the folder %s. Check that WordPress can write in the "
+"root of your site."
+msgstr ""
+"No hemos podido crear la carpeta %s. Comprueba que WordPress puede escribir "
+"en la raíz de tu web."
+
+#, php-format
+msgid "We could not write %s. Check the folder permissions."
+msgstr "No hemos podido escribir %s. Revisa los permisos de la carpeta."
+
+msgid "We did not receive the form data. Nothing has changed."
+msgstr "No hemos recibido los datos del formulario. No ha cambiado nada."
+
+msgid "We have imported the file and published the page."
+msgstr "Hemos importado el archivo y publicado la página."
+
+msgid "We have restored that version and it is now published."
+msgstr "Hemos restaurado esa versión y ya está publicada."
+
+msgid "We have saved and published the changes."
+msgstr "Hemos guardado y publicado los cambios."
+
+#, php-format
+msgid ""
+"We keep the last %d versions. Restoring one publishes it straight away, and "
+"the current one goes into the history."
+msgstr ""
+"Guardamos las %d últimas versiones. Restaurar una la publica al momento, y "
+"la actual pasa al historial."
+
+msgid "Website"
+msgstr "Web"
+
+#, php-format
+msgid ""
+"You are about to delete the block “%1$s” and its %2$d links. Nothing is "
+"published until you save."
+msgstr ""
+"Vas a eliminar el bloque «%1$s» y sus %2$d enlaces. No se publica nada hasta"
+" que guardes."
+
+#, php-format
+msgid "You are about to delete “%s”. Nothing is published until you save."
+msgstr "Vas a eliminar «%s». No se publica nada hasta que guardes."
+
+msgid "You are not allowed to edit the links."
+msgstr "No tienes permiso para editar los enlaces."
+
+msgid "Your own domains"
+msgstr "Tus dominios"
+
+#, php-format
+msgid "Your page is not published yet. When you save, it will appear at %s."
+msgstr "Tu página todavía no está publicada. Cuando guardes, aparecerá en %s."
+
+#, php-format
+msgid "Your page is published at %s. Every save updates it straight away."
+msgstr ""
+"Tu página está publicada en %s. Cada vez que guardas se actualiza al "
+"momento."
+
+#, php-format
+msgid "block %1$d, link %2$d"
+msgstr "bloque %1$d, enlace %2$d"
+
+msgid "footer link"
+msgstr "el enlace del pie"
+
+msgid "network"
+msgstr "red"
+
+msgid "social network"
+msgstr "la red"
+
+msgid "TBE Links"
+msgstr "TBE Links"
+
+msgid ""
+"A self-hosted link-in-bio page managed from the WordPress dashboard. It "
+"publishes a fast static page in a folder of your site, accessible and free "
+"of tracking."
+msgstr ""
+"Una página de enlaces para la bio de tus redes, alojada en tu propia web y "
+"gestionada desde el escritorio de WordPress. Publica una página estática, "
+"rápida, accesible y sin rastreo en una carpeta de tu web."
+
+msgid "Torresburriel Estudio"
+msgstr "Torresburriel Estudio"

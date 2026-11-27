@@ -1,0 +1,516 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TBE Links 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/torresburriel-estudio/tbe-links/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tbe-links\n"
+
+#, php-format
+msgid "%s deleted."
+msgstr ""
+
+#, php-format
+msgid "%s moved down."
+msgstr ""
+
+#, php-format
+msgid "%s moved up."
+msgstr ""
+
+msgid "(external site)"
+msgstr ""
+
+msgid "(featured)"
+msgstr ""
+
+msgid "(hidden)"
+msgstr ""
+
+msgid "(opens in a new tab)"
+msgstr ""
+
+msgid "Accent colour"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Add UTM parameters to links that point to my domains"
+msgstr ""
+
+msgid "Add block"
+msgstr ""
+
+msgid "Add footer link"
+msgstr ""
+
+msgid "Add link to this block"
+msgstr ""
+
+msgid "Add network"
+msgstr ""
+
+msgid "Added at the end."
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Backups"
+msgstr ""
+
+msgid "Before importing"
+msgstr ""
+
+msgid "Before restoring"
+msgstr ""
+
+msgid "Before saving the links"
+msgstr ""
+
+msgid "Before saving the settings"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+#, php-format
+msgid "Block %d without title"
+msgstr ""
+
+msgid "Block title"
+msgstr ""
+
+#, php-format
+msgid "Check %1$s number %2$d: it needs a name and a valid address."
+msgstr ""
+
+msgid "Choose a JSON file of up to 1 MB."
+msgstr ""
+
+msgid "Choose logo"
+msgstr ""
+
+msgid "Colour preview"
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Correct it and save again. What you were editing is still in the form."
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete block"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+#, php-format
+msgid "Details of %s"
+msgstr ""
+
+msgid "Download backup"
+msgstr ""
+
+msgid ""
+"Download your links and settings as a JSON file, to keep a copy or move them"
+" to another site. The logo is not included."
+msgstr ""
+
+msgid "Edit links"
+msgstr ""
+
+msgid "Error: WordPress cannot write the page"
+msgstr ""
+
+msgid "Error: the changes have not been published"
+msgstr ""
+
+msgid "Error: the folder belongs to something else"
+msgstr ""
+
+msgid "Featured"
+msgstr ""
+
+msgid "Featured (accent button)"
+msgstr ""
+
+msgid "Featured link"
+msgstr ""
+
+msgid "Folder"
+msgstr ""
+
+msgid "Footer links"
+msgstr ""
+
+#, php-format
+msgid ""
+"Give WordPress write permission on %s. Until then, saving will not publish "
+"anything."
+msgstr ""
+
+msgid "Header"
+msgstr ""
+
+msgid "Header colour"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "History and backups"
+msgstr ""
+
+msgid "Import a backup"
+msgstr ""
+
+msgid "Import and publish"
+msgstr ""
+
+msgid ""
+"It goes in the header, bottom right. Use a version that reads well on the "
+"header colour."
+msgstr ""
+
+msgid ""
+"It replaces the current links and publishes them. The current version goes "
+"into the history first."
+msgstr ""
+
+msgid "Leave it empty if you do not want a heading."
+msgstr ""
+
+msgid "Let search engines index the page"
+msgstr ""
+
+msgid "Line colour"
+msgstr ""
+
+msgid "Link"
+msgstr ""
+
+#, php-format
+msgid "Link %d without title"
+msgstr ""
+
+msgid "Links"
+msgstr ""
+
+msgid ""
+"Links are grouped in blocks. A block without a title is shown without a "
+"heading, which suits a featured link at the top."
+msgstr ""
+
+msgid ""
+"Links to these domains are not marked as external and, if UTM parameters are"
+" on, receive them. Separated by spaces, for example example.com "
+"www.example.com"
+msgstr ""
+
+msgid "Loading the editor…"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "Logo alternative text"
+msgstr ""
+
+msgid "Look"
+msgstr ""
+
+#, php-format
+msgid "Made with %s"
+msgstr ""
+
+msgid "Moment"
+msgstr ""
+
+msgid "Move block down"
+msgstr ""
+
+msgid "Move block up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "No address"
+msgstr ""
+
+msgid ""
+"No text colour reaches 4.5:1 on the accent colour. Choose a darker or "
+"lighter accent for the featured button."
+msgstr ""
+
+msgid "Notice"
+msgstr ""
+
+msgid "Notice about contrast"
+msgstr ""
+
+msgid "Optional. It helps other people find the plugin."
+msgstr ""
+
+msgid "Optional. One line under the title."
+msgstr ""
+
+msgid "Person"
+msgstr ""
+
+msgid "Privacy"
+msgstr ""
+
+msgid "Remove logo"
+msgstr ""
+
+#, php-format
+msgid "Reorder or delete %s"
+msgstr ""
+
+msgid "Restore this version"
+msgstr ""
+
+msgid "Save and publish"
+msgstr ""
+
+msgid "Save settings and publish"
+msgstr ""
+
+msgid "Search engines and measurement"
+msgstr ""
+
+msgid "Sections"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show “Made with TBE Links” in the footer"
+msgstr ""
+
+msgid "Shown under the name in the accent colour."
+msgstr ""
+
+msgid "Skip to the links"
+msgstr ""
+
+msgid ""
+"So your analytics tool shows which visits come from this page. The page "
+"itself sets no cookies and tracks nothing."
+msgstr ""
+
+msgid "Social networks"
+msgstr ""
+
+msgid ""
+"Someone changed the links while you were editing. Reload the page to see the"
+" current version before saving."
+msgstr ""
+
+msgid "Starts with https://, mailto: or tel:."
+msgstr ""
+
+msgid "Subtitle"
+msgstr ""
+
+msgid ""
+"Text colours are chosen automatically so that every text reaches at least "
+"WCAG AA contrast. If a colour does not contrast enough, we use a safer one "
+"for that text and tell you here."
+msgstr ""
+
+msgid "That file is not a TBE Links export."
+msgstr ""
+
+msgid ""
+"The accent colour does not contrast enough with the header colour, so the "
+"subtitle is shown in the header text colour."
+msgstr ""
+
+#, php-format
+msgid ""
+"The address of %1$s (“%2$s”) is not valid. It must start with https://, "
+"mailto: or tel:."
+msgstr ""
+
+msgid "The changes are saved but not published."
+msgstr ""
+
+msgid "The file has errors and we have not imported it:"
+msgstr ""
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links, so we have "
+"not touched it. Choose another folder name in Settings."
+msgstr ""
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links. Choose "
+"another folder name in Settings."
+msgstr ""
+
+#, php-format
+msgid ""
+"The folder /%s/ already exists and was not created by TBE Links. Choose "
+"another name."
+msgstr ""
+
+msgid ""
+"The folder name can only contain lowercase letters, numbers and hyphens, and"
+" cannot be a WordPress folder."
+msgstr ""
+
+msgid ""
+"The header colour is too light for titles on the page background, so titles "
+"and buttons use dark grey."
+msgstr ""
+
+msgid "The header name is missing."
+msgstr ""
+
+msgid "The logo must be an image from the media library."
+msgstr ""
+
+#, php-format
+msgid ""
+"The old folder /%s/ is still on the server. Delete it when you have updated "
+"your links in your social profiles."
+msgstr ""
+
+#, php-format
+msgid ""
+"The page is published at %s followed by this name. Lowercase letters, "
+"numbers and hyphens."
+msgstr ""
+
+msgid "The settings are saved but the page is not published."
+msgstr ""
+
+#, php-format
+msgid "The title of %s is missing."
+msgstr ""
+
+#, php-format
+msgid ""
+"There are no saved versions yet. Every time you save, we keep the previous "
+"version here. We keep the last %d."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Use this image"
+msgstr ""
+
+msgid ""
+"Usually the name of the organisation. If empty, the header name is used."
+msgstr ""
+
+msgid "View the published page"
+msgstr ""
+
+msgid "Visible on the page"
+msgstr ""
+
+msgid "We cannot find that version in the history."
+msgstr ""
+
+#, php-format
+msgid ""
+"We could not create the folder %s. Check that WordPress can write in the "
+"root of your site."
+msgstr ""
+
+#, php-format
+msgid "We could not write %s. Check the folder permissions."
+msgstr ""
+
+msgid "We did not receive the form data. Nothing has changed."
+msgstr ""
+
+msgid "We have imported the file and published the page."
+msgstr ""
+
+msgid "We have restored that version and it is now published."
+msgstr ""
+
+msgid "We have saved and published the changes."
+msgstr ""
+
+#, php-format
+msgid ""
+"We keep the last %d versions. Restoring one publishes it straight away, and "
+"the current one goes into the history."
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+#, php-format
+msgid ""
+"You are about to delete the block “%1$s” and its %2$d links. Nothing is "
+"published until you save."
+msgstr ""
+
+#, php-format
+msgid "You are about to delete “%s”. Nothing is published until you save."
+msgstr ""
+
+msgid "You are not allowed to edit the links."
+msgstr ""
+
+msgid "Your own domains"
+msgstr ""
+
+#, php-format
+msgid "Your page is not published yet. When you save, it will appear at %s."
+msgstr ""
+
+#, php-format
+msgid "Your page is published at %s. Every save updates it straight away."
+msgstr ""
+
+#, php-format
+msgid "block %1$d, link %2$d"
+msgstr ""
+
+msgid "footer link"
+msgstr ""
+
+msgid "network"
+msgstr ""
+
+msgid "social network"
+msgstr ""
+
+msgid "TBE Links"
+msgstr ""
+
+msgid ""
+"A self-hosted link-in-bio page managed from the WordPress dashboard. It "
+"publishes a fast static page in a folder of your site, accessible and free "
+"of tracking."
+msgstr ""
+
+msgid "Torresburriel Estudio"
+msgstr ""
